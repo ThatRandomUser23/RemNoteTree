@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 1,
+  "id": "Owen-RemTree",
+  "name": "Rem Tree",
+  "author": "Owen",
+  "repoUrl": "https://github.com/ThatRandomUser23/RemNote-RemTree",
+  "version": {
+    "major": 1,
+    "minor": 6,
+    "patch": 6
+  },
+  "theme": [],
+  "enableOnMobile": true,
+  "description": "Structure your thoughts easily with Rem Tree!",
+  "requestNative": true,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "ReadCreateModifyDelete"
+    }
+  ]
+}
